@@ -1,12 +1,12 @@
 {
   "format": "kairos-card-terms",
   "version": 1,
-  "rev": 2,
-  "updated": "2026-11-12",
+  "rev": 3,
+  "updated": "2026-12-02",
   "cards": [
     {
       "k": "csp",
-      "rev": 1,
+      "rev": 2,
       "name": "Chase Sapphire Preferred",
       "issuer": "Chase",
       "fee": 95,
@@ -15,19 +15,30 @@
       "rates": {
         "dining": 3,
         "streaming": 3,
+        "gas": 3,
         "travel": 2,
         "other": 1
       },
       "credits": [
         {
           "name": "Hotel credit, Chase Travel",
-          "amount": 50,
-          "period": "annual"
+          "amount": 100,
+          "period": "annual",
+          "how": "Hotel stays booked through Chase Travel; resets each account anniversary year."
         }
       ],
-      "seen": "Oct 2026",
-      "note": "5x on Chase Travel bookings and 3x on online groceries are not counted here.",
-      "sources": []
+      "seen": "Dec 2026, from Chase's own card page",
+      "note": "3x on gas includes EV charging. 5x on Chase Travel bookings, and 3x on online groceries and vacation homes, are not counted here.",
+      "sources": [
+        "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+        "https://chase.com/sapphire-cards/personal/preferred"
+      ],
+      "perks": [
+        {
+          "name": "Global Entry, TSA PreCheck or NEXUS fee credit (up to $120)",
+          "how": "Once every four years."
+        }
+      ]
     },
     {
       "k": "csr",
@@ -318,7 +329,7 @@
     },
     {
       "k": "bce",
-      "rev": 2,
+      "rev": 3,
       "name": "Blue Cash Everyday",
       "issuer": "American Express",
       "fee": 0,
@@ -335,11 +346,14 @@
         "online": 6000
       },
       "credits": [],
-      "seen": "Nov 2026, from Amex's own card page",
+      "seen": "Dec 2026, from Amex's own card page",
       "note": "Each 3% category applies to the first $6,000 a year, then 1%.",
       "sources": [
         "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
-      ]
+      ],
+      "protect": {
+        "purchase": 90
+      }
     },
     {
       "k": "vx",
